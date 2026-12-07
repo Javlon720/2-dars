@@ -1,0 +1,1 @@
+print("Omadbek nima gap")
